@@ -1,0 +1,14 @@
+[project]
+name = "speed"
+version = "0.1.0"
+description = "TCP & HTTP Analysis Suite (PCAP -> TCP sessions -> HTTP parsing -> metrics)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["dpkt>=1.9.8"]
+
+[project.scripts]
+speed = "speed.gui:main"
+speed-cli = "speed.cli:main"
+
+[tool.ruff]
+line-length = 100
